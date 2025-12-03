@@ -1,0 +1,104 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua"))()
+
+local Window = MakeWindow({
+    Hub = {
+        Title = "kien hub",
+        Animation = "kiendeptrai2k10"
+    },
+    Key = {
+        KeySystem = true,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+            Notifications = true,
+            CorrectKey = "Running the Script...",
+            Incorrectkey = "The key is incorrect",
+            CopyKeyLink = "Copied to Clipboard"
+        }
+    }
+})
+
+MinimizeButton({
+    Image = "http://www.roblox.com/asset/?id=115337411842044",
+    Size = {50, 20},
+    Color = Color3.fromRGB(10, 10, 10),
+    Corner = true,
+    Stroke = false,
+    StrokeColor = Color3.fromRGB(0, 255, 200)
+})
+
+-- Tabs
+local Tab1o = MakeTab({Name = "Script"})
+local Tab2o = MakeTab({Name = "script 1"})
+local Tab3o = MakeTab({Name = "script 2"})
+local Tab4o = MakeTab({Name = "script 3"})
+local Tab5o = MakeTab({Name = "script 4"})
+local Tab6o = MakeTab({Name = "script 5"})
+local Tab7o = MakeTab({Name = "script 6"})
+local Tab8o = MakeTab({Name = "script 7"})
+local Tab9o = MakeTab({Name = "script 8"})
+-- Button
+AddButton(Tab1o, {
+    Name = "bỏ con",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/zxcursedsocute/Forsaken-Script/refs/heads/main/lua"))()
+    end
+})
+
+AddButton(Tab2o, {
+    Name = "Redz Hub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/huy384/redzHub/refs/heads/main/redzHub.lua"))()
+    end
+})
+
+AddButton(Tab3o, {
+    Name = "fly",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/XNEOFF/FlyGuiV3/main/FlyGuiV3.txt"))()
+    end
+})
+
+AddButton(Tab4o, {
+    Name = "tốc độ",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/SPQT6v5J"))()
+    end
+})
+
+AddButton(Tab5o, {
+    Name = "fosaken1",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/zxcursedsocute/Forsaken-Script/refs/heads/main/lua"))()
+    end
+})
+
+AddButton(Tab6o, {
+    Name = "fosaken 2 key(Eps1llon)",
+    Callback = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/81aa13a754bdf816b17af79a76653992.lua"))()
+    end
+})
+
+AddButton(Tab7o, {
+    Name = "speed hub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true)) ()
+    end
+})
+
+AddButton(Tab8o, {
+    Name = "infinite",
+    Callback = function()
+        loadstring(game:HttpGet("https://obj.wearedevs.net/2/scripts/Infinite%20Yield.lua"))()
+    end
+})
+
+AddButton(Tab9o, {
+    Name = "anh thợ rèn may mắn",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastefy.app/DfumnMOa/raw"))()
+    end
+})
